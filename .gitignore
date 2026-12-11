@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.idea/
+.junie/
+*.iml
+
+# practice files
+testCamera.py
+handDetect.py
+gestureDetect.py
+gestureStable.py
